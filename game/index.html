@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>STARFALL FRONTIER — light 3 beacons, outrun the storm</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1026;color:#fff;font-family:system-ui,sans-serif;text-align:center}
+#wrap{max-width:980px;margin:0 auto;padding:8px}
+canvas{width:100%;height:auto;display:block;border-radius:14px;background:#17351f;touch-action:none}
+#controls{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px;margin-top:10px;align-items:stretch}
+#stickhint{display:flex;align-items:center;justify-content:center;background:#1d2a4a;border-radius:16px;font-size:clamp(16px,3.8vw,24px);font-weight:900;padding:18px 6px}
+button{border:0;border-radius:16px;padding:24px 4px;font-size:clamp(20px,5vw,32px);font-weight:900;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none}
+#dash{background:#ffb703;color:#241300}
+#use{background:#57e6c9;color:#07130f}
+#use.ready{animation:pulse .8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(87,230,201,.45);filter:brightness(1.25)}}
+#start{width:100%;margin-top:10px;background:#ef476f;color:#fff}
+p{font-size:17px;font-weight:700;margin:10px 4px;line-height:1.45}
+</style></head><body><div id="wrap">
+<canvas id="cv" width="960" height="540"></canvas>
+<div id="controls">
+<div id="stickhint">🕹 DRAG LEFT SIDE TO MOVE</div>
+<button id="dash">💨 DASH / RAM</button>
+<button id="use">✦ USE</button>
+</div>
+<button id="start">▶ START — 180s BEFORE THE STORM</button>
+<p>Collect <b>★ star cores</b> → <b>DASH</b> into a beacon guardian to stun it → press <b>USE</b> (2 cores) to light the beacon. Light all <b>3 beacons</b>, then run back to the golden ark ring. Keys: WASD / arrows move · SPACE dash · E use.</p>
+</div><script src="game.js"></script></body></html>
